@@ -1,0 +1,10 @@
+{
+  "orders": {},
+  "history": [],
+  "stats": {
+    "totalOrders": 0,
+    "completedOrders": 0,
+    "cancelledOrders": 0,
+    "pendingOrders": 0
+  }
+}

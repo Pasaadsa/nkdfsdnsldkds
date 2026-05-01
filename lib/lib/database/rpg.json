@@ -1,0 +1,1796 @@
+{
+  "users": {
+    "6285821550757": {
+      "name": null,
+      "level": 1,
+      "exp": 0,
+      "expNeeded": 100,
+      "money": 0,
+      "bank": 0,
+      "health": 100,
+      "maxHealth": 100,
+      "energy": 100,
+      "maxEnergy": 100,
+      "stamina": 100,
+      "maxStamina": 100,
+      "class": "Novice",
+      "classLevel": 1,
+      "skillPoints": 0,
+      "skills": {},
+      "battleStats": {
+        "attack": 10,
+        "defense": 5,
+        "magicAttack": 0,
+        "magicDefense": 0,
+        "speed": 5,
+        "critRate": 5,
+        "critDamage": 150
+      },
+      "equipped": {
+        "weapon": null,
+        "armor": null,
+        "accessory": null
+      },
+      "inventory": {},
+      "equipment": {
+        "weapon": null,
+        "armor": null,
+        "tool": null
+      },
+      "upgrades": {
+        "weapon": 0,
+        "armor": 0,
+        "accessory": 0
+      },
+      "training": {
+        "totalTrain": 0,
+        "lastTrain": null,
+        "trainStreak": 0
+      },
+      "profession": null,
+      "professionLevel": 1,
+      "professionExp": 0,
+      "jobPerformance": 100,
+      "totalJobs": 0,
+      "successfulJobs": 0,
+      "lastWork": null,
+      "lastMine": null,
+      "lastFish": null,
+      "lastHunt": null,
+      "lastCrime": null,
+      "lastNgopi": null,
+      "lastNonton": null,
+      "lastGym": null,
+      "lastSteal": null,
+      "lastSleep": null,
+      "weeklyStreak": {
+        "count": 0,
+        "highestWeekly": 0,
+        "lastClaim": null,
+        "totalClaims": 0,
+        "missedWeeks": 0,
+        "rewards": {
+          "totalMoney": 0,
+          "totalItems": 0,
+          "totalExp": 0
+        }
+      },
+      "dailyStreak": {
+        "count": 0,
+        "weeklyQualified": false,
+        "weeksQualified": 0,
+        "highestStreak": 0,
+        "lastClaim": null,
+        "totalClaims": 0,
+        "missedDays": 0,
+        "rewards": {
+          "totalMoney": 0,
+          "totalItems": 0
+        }
+      },
+      "gymStreak": {
+        "count": 0,
+        "lastGym": null,
+        "maxStaminaBonus": 0
+      },
+      "ojolStats": {
+        "totalOrders": 0,
+        "totalEarn": 0
+      },
+      "business": {
+        "active": [],
+        "history": [],
+        "totalProfit": 0,
+        "totalSales": 0
+      },
+      "isBusy": false,
+      "busyUntil": null,
+      "busyReason": null,
+      "isSleeping": false,
+      "sleepUntil": null,
+      "strength": 5,
+      "intelligence": 5,
+      "agility": 5,
+      "luck": 5,
+      "workHistory": [],
+      "createdAt": "2026-04-22T13:52:05.016Z",
+      "lastUpdated": "2026-04-22T13:52:05.016Z"
+    },
+    "120363403661681272@newsletter": {
+      "level": 1,
+      "exp": 0,
+      "expNeeded": 100,
+      "money": 0,
+      "bank": 0,
+      "health": 100,
+      "maxHealth": 100,
+      "energy": 100,
+      "maxEnergy": 100,
+      "stamina": 100,
+      "maxStamina": 100,
+      "class": "Novice",
+      "classLevel": 1,
+      "skillPoints": 0,
+      "skills": {},
+      "battleStats": {
+        "attack": 10,
+        "defense": 5,
+        "magicAttack": 0,
+        "magicDefense": 0,
+        "speed": 5,
+        "critRate": 5,
+        "critDamage": 150
+      },
+      "equipped": {
+        "weapon": null,
+        "armor": null,
+        "accessory": null
+      },
+      "inventory": {},
+      "equipment": {
+        "weapon": null,
+        "armor": null,
+        "tool": null
+      },
+      "upgrades": {
+        "weapon": 0,
+        "armor": 0,
+        "accessory": 0
+      },
+      "training": {
+        "totalTrain": 0,
+        "lastTrain": null,
+        "trainStreak": 0
+      },
+      "profession": null,
+      "professionLevel": 1,
+      "professionExp": 0,
+      "jobPerformance": 100,
+      "totalJobs": 0,
+      "successfulJobs": 0,
+      "lastWork": null,
+      "lastMine": null,
+      "lastFish": null,
+      "lastHunt": null,
+      "lastCrime": null,
+      "lastNgopi": null,
+      "lastNonton": null,
+      "lastGym": null,
+      "lastSteal": null,
+      "lastSleep": null,
+      "weeklyStreak": {
+        "count": 0,
+        "highestWeekly": 0,
+        "lastClaim": null,
+        "totalClaims": 0,
+        "missedWeeks": 0,
+        "rewards": {
+          "totalMoney": 0,
+          "totalItems": 0,
+          "totalExp": 0
+        }
+      },
+      "dailyStreak": {
+        "count": 0,
+        "weeklyQualified": false,
+        "weeksQualified": 0,
+        "highestStreak": 0,
+        "lastClaim": null,
+        "totalClaims": 0,
+        "missedDays": 0,
+        "rewards": {
+          "totalMoney": 0,
+          "totalItems": 0
+        }
+      },
+      "gymStreak": {
+        "count": 0,
+        "lastGym": null,
+        "maxStaminaBonus": 0
+      },
+      "ojolStats": {
+        "totalOrders": 0,
+        "totalEarn": 0
+      },
+      "business": {
+        "active": [],
+        "history": [],
+        "totalProfit": 0,
+        "totalSales": 0
+      },
+      "isBusy": false,
+      "busyUntil": null,
+      "busyReason": null,
+      "isSleeping": false,
+      "sleepUntil": null,
+      "strength": 5,
+      "intelligence": 5,
+      "agility": 5,
+      "luck": 5,
+      "workHistory": [],
+      "createdAt": "2026-04-22T14:25:23.909Z",
+      "lastUpdated": "2026-04-22T14:25:23.909Z"
+    },
+    "120363420619530273@newsletter": {
+      "level": 1,
+      "exp": 0,
+      "expNeeded": 100,
+      "money": 0,
+      "bank": 0,
+      "health": 100,
+      "maxHealth": 100,
+      "energy": 100,
+      "maxEnergy": 100,
+      "stamina": 100,
+      "maxStamina": 100,
+      "class": "Novice",
+      "classLevel": 1,
+      "skillPoints": 0,
+      "skills": {},
+      "battleStats": {
+        "attack": 10,
+        "defense": 5,
+        "magicAttack": 0,
+        "magicDefense": 0,
+        "speed": 5,
+        "critRate": 5,
+        "critDamage": 150
+      },
+      "equipped": {
+        "weapon": null,
+        "armor": null,
+        "accessory": null
+      },
+      "inventory": {},
+      "equipment": {
+        "weapon": null,
+        "armor": null,
+        "tool": null
+      },
+      "upgrades": {
+        "weapon": 0,
+        "armor": 0,
+        "accessory": 0
+      },
+      "training": {
+        "totalTrain": 0,
+        "lastTrain": null,
+        "trainStreak": 0
+      },
+      "profession": null,
+      "professionLevel": 1,
+      "professionExp": 0,
+      "jobPerformance": 100,
+      "totalJobs": 0,
+      "successfulJobs": 0,
+      "lastWork": null,
+      "lastMine": null,
+      "lastFish": null,
+      "lastHunt": null,
+      "lastCrime": null,
+      "lastNgopi": null,
+      "lastNonton": null,
+      "lastGym": null,
+      "lastSteal": null,
+      "lastSleep": null,
+      "weeklyStreak": {
+        "count": 0,
+        "highestWeekly": 0,
+        "lastClaim": null,
+        "totalClaims": 0,
+        "missedWeeks": 0,
+        "rewards": {
+          "totalMoney": 0,
+          "totalItems": 0,
+          "totalExp": 0
+        }
+      },
+      "dailyStreak": {
+        "count": 0,
+        "weeklyQualified": false,
+        "weeksQualified": 0,
+        "highestStreak": 0,
+        "lastClaim": null,
+        "totalClaims": 0,
+        "missedDays": 0,
+        "rewards": {
+          "totalMoney": 0,
+          "totalItems": 0
+        }
+      },
+      "gymStreak": {
+        "count": 0,
+        "lastGym": null,
+        "maxStaminaBonus": 0
+      },
+      "ojolStats": {
+        "totalOrders": 0,
+        "totalEarn": 0
+      },
+      "business": {
+        "active": [],
+        "history": [],
+        "totalProfit": 0,
+        "totalSales": 0
+      },
+      "isBusy": false,
+      "busyUntil": null,
+      "busyReason": null,
+      "isSleeping": false,
+      "sleepUntil": null,
+      "strength": 5,
+      "intelligence": 5,
+      "agility": 5,
+      "luck": 5,
+      "workHistory": [],
+      "createdAt": "2026-04-22T15:19:56.915Z",
+      "lastUpdated": "2026-04-22T15:19:56.915Z"
+    },
+    "120363423837510800@newsletter": {
+      "level": 1,
+      "exp": 0,
+      "expNeeded": 100,
+      "money": 0,
+      "bank": 0,
+      "health": 100,
+      "maxHealth": 100,
+      "energy": 100,
+      "maxEnergy": 100,
+      "stamina": 100,
+      "maxStamina": 100,
+      "class": "Novice",
+      "classLevel": 1,
+      "skillPoints": 0,
+      "skills": {},
+      "battleStats": {
+        "attack": 10,
+        "defense": 5,
+        "magicAttack": 0,
+        "magicDefense": 0,
+        "speed": 5,
+        "critRate": 5,
+        "critDamage": 150
+      },
+      "equipped": {
+        "weapon": null,
+        "armor": null,
+        "accessory": null
+      },
+      "inventory": {},
+      "equipment": {
+        "weapon": null,
+        "armor": null,
+        "tool": null
+      },
+      "upgrades": {
+        "weapon": 0,
+        "armor": 0,
+        "accessory": 0
+      },
+      "training": {
+        "totalTrain": 0,
+        "lastTrain": null,
+        "trainStreak": 0
+      },
+      "profession": null,
+      "professionLevel": 1,
+      "professionExp": 0,
+      "jobPerformance": 100,
+      "totalJobs": 0,
+      "successfulJobs": 0,
+      "lastWork": null,
+      "lastMine": null,
+      "lastFish": null,
+      "lastHunt": null,
+      "lastCrime": null,
+      "lastNgopi": null,
+      "lastNonton": null,
+      "lastGym": null,
+      "lastSteal": null,
+      "lastSleep": null,
+      "weeklyStreak": {
+        "count": 0,
+        "highestWeekly": 0,
+        "lastClaim": null,
+        "totalClaims": 0,
+        "missedWeeks": 0,
+        "rewards": {
+          "totalMoney": 0,
+          "totalItems": 0,
+          "totalExp": 0
+        }
+      },
+      "dailyStreak": {
+        "count": 0,
+        "weeklyQualified": false,
+        "weeksQualified": 0,
+        "highestStreak": 0,
+        "lastClaim": null,
+        "totalClaims": 0,
+        "missedDays": 0,
+        "rewards": {
+          "totalMoney": 0,
+          "totalItems": 0
+        }
+      },
+      "gymStreak": {
+        "count": 0,
+        "lastGym": null,
+        "maxStaminaBonus": 0
+      },
+      "ojolStats": {
+        "totalOrders": 0,
+        "totalEarn": 0
+      },
+      "business": {
+        "active": [],
+        "history": [],
+        "totalProfit": 0,
+        "totalSales": 0
+      },
+      "isBusy": false,
+      "busyUntil": null,
+      "busyReason": null,
+      "isSleeping": false,
+      "sleepUntil": null,
+      "strength": 5,
+      "intelligence": 5,
+      "agility": 5,
+      "luck": 5,
+      "workHistory": [],
+      "createdAt": "2026-04-22T16:19:56.296Z",
+      "lastUpdated": "2026-04-22T16:19:56.296Z"
+    },
+    "120363420757607688@newsletter": {
+      "level": 1,
+      "exp": 0,
+      "expNeeded": 100,
+      "money": 0,
+      "bank": 0,
+      "health": 100,
+      "maxHealth": 100,
+      "energy": 100,
+      "maxEnergy": 100,
+      "stamina": 100,
+      "maxStamina": 100,
+      "class": "Novice",
+      "classLevel": 1,
+      "skillPoints": 0,
+      "skills": {},
+      "battleStats": {
+        "attack": 10,
+        "defense": 5,
+        "magicAttack": 0,
+        "magicDefense": 0,
+        "speed": 5,
+        "critRate": 5,
+        "critDamage": 150
+      },
+      "equipped": {
+        "weapon": null,
+        "armor": null,
+        "accessory": null
+      },
+      "inventory": {},
+      "equipment": {
+        "weapon": null,
+        "armor": null,
+        "tool": null
+      },
+      "upgrades": {
+        "weapon": 0,
+        "armor": 0,
+        "accessory": 0
+      },
+      "training": {
+        "totalTrain": 0,
+        "lastTrain": null,
+        "trainStreak": 0
+      },
+      "profession": null,
+      "professionLevel": 1,
+      "professionExp": 0,
+      "jobPerformance": 100,
+      "totalJobs": 0,
+      "successfulJobs": 0,
+      "lastWork": null,
+      "lastMine": null,
+      "lastFish": null,
+      "lastHunt": null,
+      "lastCrime": null,
+      "lastNgopi": null,
+      "lastNonton": null,
+      "lastGym": null,
+      "lastSteal": null,
+      "lastSleep": null,
+      "weeklyStreak": {
+        "count": 0,
+        "highestWeekly": 0,
+        "lastClaim": null,
+        "totalClaims": 0,
+        "missedWeeks": 0,
+        "rewards": {
+          "totalMoney": 0,
+          "totalItems": 0,
+          "totalExp": 0
+        }
+      },
+      "dailyStreak": {
+        "count": 0,
+        "weeklyQualified": false,
+        "weeksQualified": 0,
+        "highestStreak": 0,
+        "lastClaim": null,
+        "totalClaims": 0,
+        "missedDays": 0,
+        "rewards": {
+          "totalMoney": 0,
+          "totalItems": 0
+        }
+      },
+      "gymStreak": {
+        "count": 0,
+        "lastGym": null,
+        "maxStaminaBonus": 0
+      },
+      "ojolStats": {
+        "totalOrders": 0,
+        "totalEarn": 0
+      },
+      "business": {
+        "active": [],
+        "history": [],
+        "totalProfit": 0,
+        "totalSales": 0
+      },
+      "isBusy": false,
+      "busyUntil": null,
+      "busyReason": null,
+      "isSleeping": false,
+      "sleepUntil": null,
+      "strength": 5,
+      "intelligence": 5,
+      "agility": 5,
+      "luck": 5,
+      "workHistory": [],
+      "createdAt": "2026-04-22T17:14:53.401Z",
+      "lastUpdated": "2026-04-22T17:14:53.401Z"
+    },
+    "6282241182487@s.whatsapp.net": {
+      "name": "call me ndika",
+      "level": 1,
+      "exp": 200,
+      "expNeeded": 100,
+      "money": 9500,
+      "bank": 0,
+      "health": 100,
+      "maxHealth": 100,
+      "energy": 58,
+      "maxEnergy": 100,
+      "stamina": 100,
+      "maxStamina": 100,
+      "class": "Novice",
+      "classLevel": 1,
+      "skillPoints": 0,
+      "skills": {},
+      "battleStats": {
+        "attack": 10,
+        "defense": 5,
+        "magicAttack": 0,
+        "magicDefense": 0,
+        "speed": 5,
+        "critRate": 5,
+        "critDamage": 150
+      },
+      "equipped": {
+        "weapon": null,
+        "armor": null,
+        "accessory": null
+      },
+      "inventory": {},
+      "equipment": {
+        "weapon": null,
+        "armor": null,
+        "tool": null
+      },
+      "upgrades": {
+        "weapon": 0,
+        "armor": 0,
+        "accessory": 0
+      },
+      "training": {
+        "totalTrain": 0,
+        "lastTrain": null,
+        "trainStreak": 0
+      },
+      "profession": null,
+      "professionLevel": 1,
+      "professionExp": 0,
+      "jobPerformance": 100,
+      "totalJobs": 0,
+      "successfulJobs": 0,
+      "lastWork": null,
+      "lastMine": null,
+      "lastFish": null,
+      "lastHunt": null,
+      "lastCrime": null,
+      "lastNgopi": null,
+      "lastNonton": null,
+      "lastGym": null,
+      "lastSteal": null,
+      "lastSleep": null,
+      "weeklyStreak": {
+        "count": 0,
+        "highestWeekly": 0,
+        "lastClaim": null,
+        "totalClaims": 0,
+        "missedWeeks": 0,
+        "rewards": {
+          "totalMoney": 0,
+          "totalItems": 0,
+          "totalExp": 0
+        }
+      },
+      "dailyStreak": {
+        "count": 0,
+        "weeklyQualified": false,
+        "weeksQualified": 0,
+        "highestStreak": 0,
+        "lastClaim": null,
+        "totalClaims": 0,
+        "missedDays": 0,
+        "rewards": {
+          "totalMoney": 0,
+          "totalItems": 0
+        }
+      },
+      "gymStreak": {
+        "count": 0,
+        "lastGym": null,
+        "maxStaminaBonus": 0
+      },
+      "ojolStats": {
+        "totalOrders": 0,
+        "totalEarn": 0
+      },
+      "business": {
+        "active": [],
+        "history": [],
+        "totalProfit": 0,
+        "totalSales": 0
+      },
+      "isBusy": false,
+      "busyUntil": null,
+      "busyReason": null,
+      "isSleeping": false,
+      "sleepUntil": null,
+      "strength": 5,
+      "intelligence": 5,
+      "agility": 5,
+      "luck": 5,
+      "workHistory": [],
+      "createdAt": "2026-04-22T22:20:45.629Z",
+      "lastUpdated": "2026-04-24T03:29:51.140Z",
+      "gameStats": {
+        "tebakgambar": {
+          "wins": 1,
+          "losses": 0
+        },
+        "totalWins": 1,
+        "totalGames": 1
+      },
+      "gameStreak": {
+        "tebakgambar": 1
+      }
+    },
+    "6285821550757@s.whatsapp.net": {
+      "name": "NdikaCunm",
+      "level": 1,
+      "exp": 0,
+      "expNeeded": 100,
+      "money": 0,
+      "bank": 0,
+      "health": 100,
+      "maxHealth": 100,
+      "energy": 100,
+      "maxEnergy": 100,
+      "stamina": 100,
+      "maxStamina": 100,
+      "class": "Novice",
+      "classLevel": 1,
+      "skillPoints": 0,
+      "skills": {},
+      "battleStats": {
+        "attack": 10,
+        "defense": 5,
+        "magicAttack": 0,
+        "magicDefense": 0,
+        "speed": 5,
+        "critRate": 5,
+        "critDamage": 150
+      },
+      "equipped": {
+        "weapon": null,
+        "armor": null,
+        "accessory": null
+      },
+      "inventory": {},
+      "equipment": {
+        "weapon": null,
+        "armor": null,
+        "tool": null
+      },
+      "upgrades": {
+        "weapon": 0,
+        "armor": 0,
+        "accessory": 0
+      },
+      "training": {
+        "totalTrain": 0,
+        "lastTrain": null,
+        "trainStreak": 0
+      },
+      "profession": null,
+      "professionLevel": 1,
+      "professionExp": 0,
+      "jobPerformance": 100,
+      "totalJobs": 0,
+      "successfulJobs": 0,
+      "lastWork": null,
+      "lastMine": null,
+      "lastFish": null,
+      "lastHunt": null,
+      "lastCrime": null,
+      "lastNgopi": null,
+      "lastNonton": null,
+      "lastGym": null,
+      "lastSteal": null,
+      "lastSleep": null,
+      "weeklyStreak": {
+        "count": 0,
+        "highestWeekly": 0,
+        "lastClaim": null,
+        "totalClaims": 0,
+        "missedWeeks": 0,
+        "rewards": {
+          "totalMoney": 0,
+          "totalItems": 0,
+          "totalExp": 0
+        }
+      },
+      "dailyStreak": {
+        "count": 0,
+        "weeklyQualified": false,
+        "weeksQualified": 0,
+        "highestStreak": 0,
+        "lastClaim": null,
+        "totalClaims": 0,
+        "missedDays": 0,
+        "rewards": {
+          "totalMoney": 0,
+          "totalItems": 0
+        }
+      },
+      "gymStreak": {
+        "count": 0,
+        "lastGym": null,
+        "maxStaminaBonus": 0
+      },
+      "ojolStats": {
+        "totalOrders": 0,
+        "totalEarn": 0
+      },
+      "business": {
+        "active": [],
+        "history": [],
+        "totalProfit": 0,
+        "totalSales": 0
+      },
+      "isBusy": false,
+      "busyUntil": null,
+      "busyReason": null,
+      "isSleeping": false,
+      "sleepUntil": null,
+      "strength": 5,
+      "intelligence": 5,
+      "agility": 5,
+      "luck": 5,
+      "workHistory": [],
+      "createdAt": "2026-04-22T22:20:48.208Z",
+      "lastUpdated": "2026-04-22T22:20:48.208Z"
+    },
+    "120363409117499966@newsletter": {
+      "level": 1,
+      "exp": 0,
+      "expNeeded": 100,
+      "money": 0,
+      "bank": 0,
+      "health": 100,
+      "maxHealth": 100,
+      "energy": 100,
+      "maxEnergy": 100,
+      "stamina": 100,
+      "maxStamina": 100,
+      "class": "Novice",
+      "classLevel": 1,
+      "skillPoints": 0,
+      "skills": {},
+      "battleStats": {
+        "attack": 10,
+        "defense": 5,
+        "magicAttack": 0,
+        "magicDefense": 0,
+        "speed": 5,
+        "critRate": 5,
+        "critDamage": 150
+      },
+      "equipped": {
+        "weapon": null,
+        "armor": null,
+        "accessory": null
+      },
+      "inventory": {},
+      "equipment": {
+        "weapon": null,
+        "armor": null,
+        "tool": null
+      },
+      "upgrades": {
+        "weapon": 0,
+        "armor": 0,
+        "accessory": 0
+      },
+      "training": {
+        "totalTrain": 0,
+        "lastTrain": null,
+        "trainStreak": 0
+      },
+      "profession": null,
+      "professionLevel": 1,
+      "professionExp": 0,
+      "jobPerformance": 100,
+      "totalJobs": 0,
+      "successfulJobs": 0,
+      "lastWork": null,
+      "lastMine": null,
+      "lastFish": null,
+      "lastHunt": null,
+      "lastCrime": null,
+      "lastNgopi": null,
+      "lastNonton": null,
+      "lastGym": null,
+      "lastSteal": null,
+      "lastSleep": null,
+      "weeklyStreak": {
+        "count": 0,
+        "highestWeekly": 0,
+        "lastClaim": null,
+        "totalClaims": 0,
+        "missedWeeks": 0,
+        "rewards": {
+          "totalMoney": 0,
+          "totalItems": 0,
+          "totalExp": 0
+        }
+      },
+      "dailyStreak": {
+        "count": 0,
+        "weeklyQualified": false,
+        "weeksQualified": 0,
+        "highestStreak": 0,
+        "lastClaim": null,
+        "totalClaims": 0,
+        "missedDays": 0,
+        "rewards": {
+          "totalMoney": 0,
+          "totalItems": 0
+        }
+      },
+      "gymStreak": {
+        "count": 0,
+        "lastGym": null,
+        "maxStaminaBonus": 0
+      },
+      "ojolStats": {
+        "totalOrders": 0,
+        "totalEarn": 0
+      },
+      "business": {
+        "active": [],
+        "history": [],
+        "totalProfit": 0,
+        "totalSales": 0
+      },
+      "isBusy": false,
+      "busyUntil": null,
+      "busyReason": null,
+      "isSleeping": false,
+      "sleepUntil": null,
+      "strength": 5,
+      "intelligence": 5,
+      "agility": 5,
+      "luck": 5,
+      "workHistory": [],
+      "createdAt": "2026-04-23T00:06:00.853Z",
+      "lastUpdated": "2026-04-23T00:06:00.853Z"
+    },
+    "120363417515890431@newsletter": {
+      "level": 1,
+      "exp": 0,
+      "expNeeded": 100,
+      "money": 0,
+      "bank": 0,
+      "health": 100,
+      "maxHealth": 100,
+      "energy": 100,
+      "maxEnergy": 100,
+      "stamina": 100,
+      "maxStamina": 100,
+      "class": "Novice",
+      "classLevel": 1,
+      "skillPoints": 0,
+      "skills": {},
+      "battleStats": {
+        "attack": 10,
+        "defense": 5,
+        "magicAttack": 0,
+        "magicDefense": 0,
+        "speed": 5,
+        "critRate": 5,
+        "critDamage": 150
+      },
+      "equipped": {
+        "weapon": null,
+        "armor": null,
+        "accessory": null
+      },
+      "inventory": {},
+      "equipment": {
+        "weapon": null,
+        "armor": null,
+        "tool": null
+      },
+      "upgrades": {
+        "weapon": 0,
+        "armor": 0,
+        "accessory": 0
+      },
+      "training": {
+        "totalTrain": 0,
+        "lastTrain": null,
+        "trainStreak": 0
+      },
+      "profession": null,
+      "professionLevel": 1,
+      "professionExp": 0,
+      "jobPerformance": 100,
+      "totalJobs": 0,
+      "successfulJobs": 0,
+      "lastWork": null,
+      "lastMine": null,
+      "lastFish": null,
+      "lastHunt": null,
+      "lastCrime": null,
+      "lastNgopi": null,
+      "lastNonton": null,
+      "lastGym": null,
+      "lastSteal": null,
+      "lastSleep": null,
+      "weeklyStreak": {
+        "count": 0,
+        "highestWeekly": 0,
+        "lastClaim": null,
+        "totalClaims": 0,
+        "missedWeeks": 0,
+        "rewards": {
+          "totalMoney": 0,
+          "totalItems": 0,
+          "totalExp": 0
+        }
+      },
+      "dailyStreak": {
+        "count": 0,
+        "weeklyQualified": false,
+        "weeksQualified": 0,
+        "highestStreak": 0,
+        "lastClaim": null,
+        "totalClaims": 0,
+        "missedDays": 0,
+        "rewards": {
+          "totalMoney": 0,
+          "totalItems": 0
+        }
+      },
+      "gymStreak": {
+        "count": 0,
+        "lastGym": null,
+        "maxStaminaBonus": 0
+      },
+      "ojolStats": {
+        "totalOrders": 0,
+        "totalEarn": 0
+      },
+      "business": {
+        "active": [],
+        "history": [],
+        "totalProfit": 0,
+        "totalSales": 0
+      },
+      "isBusy": false,
+      "busyUntil": null,
+      "busyReason": null,
+      "isSleeping": false,
+      "sleepUntil": null,
+      "strength": 5,
+      "intelligence": 5,
+      "agility": 5,
+      "luck": 5,
+      "workHistory": [],
+      "createdAt": "2026-04-23T01:52:55.943Z",
+      "lastUpdated": "2026-04-23T01:52:55.943Z"
+    },
+    "120363404481963766@newsletter": {
+      "level": 1,
+      "exp": 0,
+      "expNeeded": 100,
+      "money": 0,
+      "bank": 0,
+      "health": 100,
+      "maxHealth": 100,
+      "energy": 100,
+      "maxEnergy": 100,
+      "stamina": 100,
+      "maxStamina": 100,
+      "class": "Novice",
+      "classLevel": 1,
+      "skillPoints": 0,
+      "skills": {},
+      "battleStats": {
+        "attack": 10,
+        "defense": 5,
+        "magicAttack": 0,
+        "magicDefense": 0,
+        "speed": 5,
+        "critRate": 5,
+        "critDamage": 150
+      },
+      "equipped": {
+        "weapon": null,
+        "armor": null,
+        "accessory": null
+      },
+      "inventory": {},
+      "equipment": {
+        "weapon": null,
+        "armor": null,
+        "tool": null
+      },
+      "upgrades": {
+        "weapon": 0,
+        "armor": 0,
+        "accessory": 0
+      },
+      "training": {
+        "totalTrain": 0,
+        "lastTrain": null,
+        "trainStreak": 0
+      },
+      "profession": null,
+      "professionLevel": 1,
+      "professionExp": 0,
+      "jobPerformance": 100,
+      "totalJobs": 0,
+      "successfulJobs": 0,
+      "lastWork": null,
+      "lastMine": null,
+      "lastFish": null,
+      "lastHunt": null,
+      "lastCrime": null,
+      "lastNgopi": null,
+      "lastNonton": null,
+      "lastGym": null,
+      "lastSteal": null,
+      "lastSleep": null,
+      "weeklyStreak": {
+        "count": 0,
+        "highestWeekly": 0,
+        "lastClaim": null,
+        "totalClaims": 0,
+        "missedWeeks": 0,
+        "rewards": {
+          "totalMoney": 0,
+          "totalItems": 0,
+          "totalExp": 0
+        }
+      },
+      "dailyStreak": {
+        "count": 0,
+        "weeklyQualified": false,
+        "weeksQualified": 0,
+        "highestStreak": 0,
+        "lastClaim": null,
+        "totalClaims": 0,
+        "missedDays": 0,
+        "rewards": {
+          "totalMoney": 0,
+          "totalItems": 0
+        }
+      },
+      "gymStreak": {
+        "count": 0,
+        "lastGym": null,
+        "maxStaminaBonus": 0
+      },
+      "ojolStats": {
+        "totalOrders": 0,
+        "totalEarn": 0
+      },
+      "business": {
+        "active": [],
+        "history": [],
+        "totalProfit": 0,
+        "totalSales": 0
+      },
+      "isBusy": false,
+      "busyUntil": null,
+      "busyReason": null,
+      "isSleeping": false,
+      "sleepUntil": null,
+      "strength": 5,
+      "intelligence": 5,
+      "agility": 5,
+      "luck": 5,
+      "workHistory": [],
+      "createdAt": "2026-04-23T03:02:47.801Z",
+      "lastUpdated": "2026-04-23T03:02:47.801Z"
+    },
+    "120363425000320171@newsletter": {
+      "level": 1,
+      "exp": 0,
+      "expNeeded": 100,
+      "money": 0,
+      "bank": 0,
+      "health": 100,
+      "maxHealth": 100,
+      "energy": 100,
+      "maxEnergy": 100,
+      "stamina": 100,
+      "maxStamina": 100,
+      "class": "Novice",
+      "classLevel": 1,
+      "skillPoints": 0,
+      "skills": {},
+      "battleStats": {
+        "attack": 10,
+        "defense": 5,
+        "magicAttack": 0,
+        "magicDefense": 0,
+        "speed": 5,
+        "critRate": 5,
+        "critDamage": 150
+      },
+      "equipped": {
+        "weapon": null,
+        "armor": null,
+        "accessory": null
+      },
+      "inventory": {},
+      "equipment": {
+        "weapon": null,
+        "armor": null,
+        "tool": null
+      },
+      "upgrades": {
+        "weapon": 0,
+        "armor": 0,
+        "accessory": 0
+      },
+      "training": {
+        "totalTrain": 0,
+        "lastTrain": null,
+        "trainStreak": 0
+      },
+      "profession": null,
+      "professionLevel": 1,
+      "professionExp": 0,
+      "jobPerformance": 100,
+      "totalJobs": 0,
+      "successfulJobs": 0,
+      "lastWork": null,
+      "lastMine": null,
+      "lastFish": null,
+      "lastHunt": null,
+      "lastCrime": null,
+      "lastNgopi": null,
+      "lastNonton": null,
+      "lastGym": null,
+      "lastSteal": null,
+      "lastSleep": null,
+      "weeklyStreak": {
+        "count": 0,
+        "highestWeekly": 0,
+        "lastClaim": null,
+        "totalClaims": 0,
+        "missedWeeks": 0,
+        "rewards": {
+          "totalMoney": 0,
+          "totalItems": 0,
+          "totalExp": 0
+        }
+      },
+      "dailyStreak": {
+        "count": 0,
+        "weeklyQualified": false,
+        "weeksQualified": 0,
+        "highestStreak": 0,
+        "lastClaim": null,
+        "totalClaims": 0,
+        "missedDays": 0,
+        "rewards": {
+          "totalMoney": 0,
+          "totalItems": 0
+        }
+      },
+      "gymStreak": {
+        "count": 0,
+        "lastGym": null,
+        "maxStaminaBonus": 0
+      },
+      "ojolStats": {
+        "totalOrders": 0,
+        "totalEarn": 0
+      },
+      "business": {
+        "active": [],
+        "history": [],
+        "totalProfit": 0,
+        "totalSales": 0
+      },
+      "isBusy": false,
+      "busyUntil": null,
+      "busyReason": null,
+      "isSleeping": false,
+      "sleepUntil": null,
+      "strength": 5,
+      "intelligence": 5,
+      "agility": 5,
+      "luck": 5,
+      "workHistory": [],
+      "createdAt": "2026-04-23T10:04:44.092Z",
+      "lastUpdated": "2026-04-23T10:04:44.092Z"
+    },
+    "186754455834764@lid": {
+      "name": "NdikaCunm",
+      "level": 1,
+      "exp": 0,
+      "expNeeded": 100,
+      "money": 0,
+      "bank": 0,
+      "health": 100,
+      "maxHealth": 100,
+      "energy": 100,
+      "maxEnergy": 100,
+      "stamina": 100,
+      "maxStamina": 100,
+      "class": "Novice",
+      "classLevel": 1,
+      "skillPoints": 0,
+      "skills": {},
+      "battleStats": {
+        "attack": 10,
+        "defense": 5,
+        "magicAttack": 0,
+        "magicDefense": 0,
+        "speed": 5,
+        "critRate": 5,
+        "critDamage": 150
+      },
+      "equipped": {
+        "weapon": null,
+        "armor": null,
+        "accessory": null
+      },
+      "inventory": {},
+      "equipment": {
+        "weapon": null,
+        "armor": null,
+        "tool": null
+      },
+      "upgrades": {
+        "weapon": 0,
+        "armor": 0,
+        "accessory": 0
+      },
+      "training": {
+        "totalTrain": 0,
+        "lastTrain": null,
+        "trainStreak": 0
+      },
+      "profession": null,
+      "professionLevel": 1,
+      "professionExp": 0,
+      "jobPerformance": 100,
+      "totalJobs": 0,
+      "successfulJobs": 0,
+      "lastWork": null,
+      "lastMine": null,
+      "lastFish": null,
+      "lastHunt": null,
+      "lastCrime": null,
+      "lastNgopi": null,
+      "lastNonton": null,
+      "lastGym": null,
+      "lastSteal": null,
+      "lastSleep": null,
+      "weeklyStreak": {
+        "count": 0,
+        "highestWeekly": 0,
+        "lastClaim": null,
+        "totalClaims": 0,
+        "missedWeeks": 0,
+        "rewards": {
+          "totalMoney": 0,
+          "totalItems": 0,
+          "totalExp": 0
+        }
+      },
+      "dailyStreak": {
+        "count": 0,
+        "weeklyQualified": false,
+        "weeksQualified": 0,
+        "highestStreak": 0,
+        "lastClaim": null,
+        "totalClaims": 0,
+        "missedDays": 0,
+        "rewards": {
+          "totalMoney": 0,
+          "totalItems": 0
+        }
+      },
+      "gymStreak": {
+        "count": 0,
+        "lastGym": null,
+        "maxStaminaBonus": 0
+      },
+      "ojolStats": {
+        "totalOrders": 0,
+        "totalEarn": 0
+      },
+      "business": {
+        "active": [],
+        "history": [],
+        "totalProfit": 0,
+        "totalSales": 0
+      },
+      "isBusy": false,
+      "busyUntil": null,
+      "busyReason": null,
+      "isSleeping": false,
+      "sleepUntil": null,
+      "strength": 5,
+      "intelligence": 5,
+      "agility": 5,
+      "luck": 5,
+      "workHistory": [],
+      "createdAt": "2026-04-23T11:55:38.682Z",
+      "lastUpdated": "2026-04-23T11:55:38.682Z"
+    },
+    "6282189447096@s.whatsapp.net": {
+      "name": "Rafa",
+      "level": 1,
+      "exp": 0,
+      "expNeeded": 100,
+      "money": 0,
+      "bank": 0,
+      "health": 100,
+      "maxHealth": 100,
+      "energy": 100,
+      "maxEnergy": 100,
+      "stamina": 100,
+      "maxStamina": 100,
+      "class": "Novice",
+      "classLevel": 1,
+      "skillPoints": 0,
+      "skills": {},
+      "battleStats": {
+        "attack": 10,
+        "defense": 5,
+        "magicAttack": 0,
+        "magicDefense": 0,
+        "speed": 5,
+        "critRate": 5,
+        "critDamage": 150
+      },
+      "equipped": {
+        "weapon": null,
+        "armor": null,
+        "accessory": null
+      },
+      "inventory": {},
+      "equipment": {
+        "weapon": null,
+        "armor": null,
+        "tool": null
+      },
+      "upgrades": {
+        "weapon": 0,
+        "armor": 0,
+        "accessory": 0
+      },
+      "training": {
+        "totalTrain": 0,
+        "lastTrain": null,
+        "trainStreak": 0
+      },
+      "profession": null,
+      "professionLevel": 1,
+      "professionExp": 0,
+      "jobPerformance": 100,
+      "totalJobs": 0,
+      "successfulJobs": 0,
+      "lastWork": null,
+      "lastMine": null,
+      "lastFish": null,
+      "lastHunt": null,
+      "lastCrime": null,
+      "lastNgopi": null,
+      "lastNonton": null,
+      "lastGym": null,
+      "lastSteal": null,
+      "lastSleep": null,
+      "weeklyStreak": {
+        "count": 0,
+        "highestWeekly": 0,
+        "lastClaim": null,
+        "totalClaims": 0,
+        "missedWeeks": 0,
+        "rewards": {
+          "totalMoney": 0,
+          "totalItems": 0,
+          "totalExp": 0
+        }
+      },
+      "dailyStreak": {
+        "count": 0,
+        "weeklyQualified": false,
+        "weeksQualified": 0,
+        "highestStreak": 0,
+        "lastClaim": null,
+        "totalClaims": 0,
+        "missedDays": 0,
+        "rewards": {
+          "totalMoney": 0,
+          "totalItems": 0
+        }
+      },
+      "gymStreak": {
+        "count": 0,
+        "lastGym": null,
+        "maxStaminaBonus": 0
+      },
+      "ojolStats": {
+        "totalOrders": 0,
+        "totalEarn": 0
+      },
+      "business": {
+        "active": [],
+        "history": [],
+        "totalProfit": 0,
+        "totalSales": 0
+      },
+      "isBusy": false,
+      "busyUntil": null,
+      "busyReason": null,
+      "isSleeping": false,
+      "sleepUntil": null,
+      "strength": 5,
+      "intelligence": 5,
+      "agility": 5,
+      "luck": 5,
+      "workHistory": [],
+      "createdAt": "2026-04-23T12:04:10.385Z",
+      "lastUpdated": "2026-04-23T12:04:10.385Z"
+    },
+    "6281325600199@s.whatsapp.net": {
+      "name": "ndika",
+      "level": 1,
+      "exp": 0,
+      "expNeeded": 100,
+      "money": 0,
+      "bank": 0,
+      "health": 100,
+      "maxHealth": 100,
+      "energy": 100,
+      "maxEnergy": 100,
+      "stamina": 100,
+      "maxStamina": 100,
+      "class": "Novice",
+      "classLevel": 1,
+      "skillPoints": 0,
+      "skills": {},
+      "battleStats": {
+        "attack": 10,
+        "defense": 5,
+        "magicAttack": 0,
+        "magicDefense": 0,
+        "speed": 5,
+        "critRate": 5,
+        "critDamage": 150
+      },
+      "equipped": {
+        "weapon": null,
+        "armor": null,
+        "accessory": null
+      },
+      "inventory": {},
+      "equipment": {
+        "weapon": null,
+        "armor": null,
+        "tool": null
+      },
+      "upgrades": {
+        "weapon": 0,
+        "armor": 0,
+        "accessory": 0
+      },
+      "training": {
+        "totalTrain": 0,
+        "lastTrain": null,
+        "trainStreak": 0
+      },
+      "profession": null,
+      "professionLevel": 1,
+      "professionExp": 0,
+      "jobPerformance": 100,
+      "totalJobs": 0,
+      "successfulJobs": 0,
+      "lastWork": null,
+      "lastMine": null,
+      "lastFish": null,
+      "lastHunt": null,
+      "lastCrime": null,
+      "lastNgopi": null,
+      "lastNonton": null,
+      "lastGym": null,
+      "lastSteal": null,
+      "lastSleep": null,
+      "weeklyStreak": {
+        "count": 0,
+        "highestWeekly": 0,
+        "lastClaim": null,
+        "totalClaims": 0,
+        "missedWeeks": 0,
+        "rewards": {
+          "totalMoney": 0,
+          "totalItems": 0,
+          "totalExp": 0
+        }
+      },
+      "dailyStreak": {
+        "count": 0,
+        "weeklyQualified": false,
+        "weeksQualified": 0,
+        "highestStreak": 0,
+        "lastClaim": null,
+        "totalClaims": 0,
+        "missedDays": 0,
+        "rewards": {
+          "totalMoney": 0,
+          "totalItems": 0
+        }
+      },
+      "gymStreak": {
+        "count": 0,
+        "lastGym": null,
+        "maxStaminaBonus": 0
+      },
+      "ojolStats": {
+        "totalOrders": 0,
+        "totalEarn": 0
+      },
+      "business": {
+        "active": [],
+        "history": [],
+        "totalProfit": 0,
+        "totalSales": 0
+      },
+      "isBusy": false,
+      "busyUntil": null,
+      "busyReason": null,
+      "isSleeping": false,
+      "sleepUntil": null,
+      "strength": 5,
+      "intelligence": 5,
+      "agility": 5,
+      "luck": 5,
+      "workHistory": [],
+      "createdAt": "2026-04-23T13:01:36.622Z",
+      "lastUpdated": "2026-04-23T13:01:36.622Z"
+    },
+    "120363404179595776@newsletter": {
+      "level": 1,
+      "exp": 0,
+      "expNeeded": 100,
+      "money": 0,
+      "bank": 0,
+      "health": 100,
+      "maxHealth": 100,
+      "energy": 100,
+      "maxEnergy": 100,
+      "stamina": 100,
+      "maxStamina": 100,
+      "class": "Novice",
+      "classLevel": 1,
+      "skillPoints": 0,
+      "skills": {},
+      "battleStats": {
+        "attack": 10,
+        "defense": 5,
+        "magicAttack": 0,
+        "magicDefense": 0,
+        "speed": 5,
+        "critRate": 5,
+        "critDamage": 150
+      },
+      "equipped": {
+        "weapon": null,
+        "armor": null,
+        "accessory": null
+      },
+      "inventory": {},
+      "equipment": {
+        "weapon": null,
+        "armor": null,
+        "tool": null
+      },
+      "upgrades": {
+        "weapon": 0,
+        "armor": 0,
+        "accessory": 0
+      },
+      "training": {
+        "totalTrain": 0,
+        "lastTrain": null,
+        "trainStreak": 0
+      },
+      "profession": null,
+      "professionLevel": 1,
+      "professionExp": 0,
+      "jobPerformance": 100,
+      "totalJobs": 0,
+      "successfulJobs": 0,
+      "lastWork": null,
+      "lastMine": null,
+      "lastFish": null,
+      "lastHunt": null,
+      "lastCrime": null,
+      "lastNgopi": null,
+      "lastNonton": null,
+      "lastGym": null,
+      "lastSteal": null,
+      "lastSleep": null,
+      "weeklyStreak": {
+        "count": 0,
+        "highestWeekly": 0,
+        "lastClaim": null,
+        "totalClaims": 0,
+        "missedWeeks": 0,
+        "rewards": {
+          "totalMoney": 0,
+          "totalItems": 0,
+          "totalExp": 0
+        }
+      },
+      "dailyStreak": {
+        "count": 0,
+        "weeklyQualified": false,
+        "weeksQualified": 0,
+        "highestStreak": 0,
+        "lastClaim": null,
+        "totalClaims": 0,
+        "missedDays": 0,
+        "rewards": {
+          "totalMoney": 0,
+          "totalItems": 0
+        }
+      },
+      "gymStreak": {
+        "count": 0,
+        "lastGym": null,
+        "maxStaminaBonus": 0
+      },
+      "ojolStats": {
+        "totalOrders": 0,
+        "totalEarn": 0
+      },
+      "business": {
+        "active": [],
+        "history": [],
+        "totalProfit": 0,
+        "totalSales": 0
+      },
+      "isBusy": false,
+      "busyUntil": null,
+      "busyReason": null,
+      "isSleeping": false,
+      "sleepUntil": null,
+      "strength": 5,
+      "intelligence": 5,
+      "agility": 5,
+      "luck": 5,
+      "workHistory": [],
+      "createdAt": "2026-04-24T02:24:03.430Z",
+      "lastUpdated": "2026-04-24T02:24:03.430Z"
+    }
+  },
+  "shop": {},
+  "leaderboard": {},
+  "hospital": {
+    "rooms": {},
+    "queue": [],
+    "doctors": 0,
+    "nurses": 0,
+    "lastUpdate": null
+  },
+  "jail": {
+    "cells": {},
+    "prisoners": {},
+    "guards": 0,
+    "lastUpdate": null
+  },
+  "bank": {
+    "totalDeposits": 0,
+    "interestRate": 0.05,
+    "lastInterest": null,
+    "bankRuns": 0,
+    "security": 100
+  },
+  "casino": {
+    "jackpot": 1000000,
+    "lastWin": null,
+    "totalBet": 0,
+    "totalPayout": 0,
+    "houseEdge": 0.05
+  },
+  "market": {
+    "blackMarket": {},
+    "police": 0,
+    "heat": 0,
+    "lastCrime": null
+  },
+  "world": {
+    "currentWeather": "cerah",
+    "currentSeason": "semi",
+    "weatherUntil": 1776887524950,
+    "seasonUntil": 1777470724950,
+    "lastEvent": null,
+    "activeEvent": null,
+    "eventUntil": null
+  },
+  "achievements": {},
+  "quests": {
+    "daily": {},
+    "weekly": {},
+    "global": []
+  }
+}

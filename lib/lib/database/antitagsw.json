@@ -1,0 +1,19 @@
+{
+  "groups": {
+    "120363421327333985@g.us": {
+      "enabled": true,
+      "action": "delete",
+      "sendWarning": true,
+      "exemptAdmins": true,
+      "totalDeleted": 1
+    }
+  },
+  "settings": {
+    "defaultAction": "delete",
+    "sendWarning": true,
+    "exemptAdmins": true
+  },
+  "stats": {
+    "totalDeleted": 1
+  }
+}

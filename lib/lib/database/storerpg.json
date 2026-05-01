@@ -1,0 +1,36 @@
+{
+  "groups": {
+    "120363421327333985@g.us": {
+      "name": "TES BOTZ",
+      "items": [
+        {
+          "id": "1776990266700",
+          "name": "Mobil ejen",
+          "description": "car",
+          "price": 500000,
+          "keyword": [
+            "bmw",
+            "mobil ejen"
+          ],
+          "imageUrl": null,
+          "hasImage": false,
+          "sold": 0,
+          "createdAt": 1776990266700,
+          "createdBy": "6282241182487@s.whatsapp.net",
+          "createdByName": "call me ndika"
+        }
+      ],
+      "totalSales": 0,
+      "totalRevenue": 0,
+      "createdAt": 1776990266700
+    }
+  },
+  "globalStore": [],
+  "transactions": [],
+  "settings": {
+    "taxRate": 0,
+    "adminFee": 0,
+    "maxItemsPerStore": 100,
+    "autoReplyEnabled": true
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "groups": {},
+  "warnings": {},
+  "settings": {
+    "defaultAction": "delete",
+    "defaultWarningLimit": 3,
+    "exemptAdmins": true,
+    "exemptBot": true,
+    "allowedLinks": [
+      "chat.whatsapp.com",
+      "t.me/YuukeyD7eppeli"
+    ]
+  }
+}

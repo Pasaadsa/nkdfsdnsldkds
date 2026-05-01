@@ -1,0 +1,9 @@
+{
+  "users": {},
+  "history": [],
+  "settings": {
+    "maxAfkTime": 24,
+    "autoRemove": true,
+    "notifyMention": true
+  }
+}

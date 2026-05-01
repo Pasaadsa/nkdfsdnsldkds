@@ -1,0 +1,9 @@
+{
+  "groups": {},
+  "settings": {
+    "defaultStartTime": "00:00",
+    "defaultEndTime": "23:59",
+    "autoReset": true,
+    "resetHour": 0
+  }
+}

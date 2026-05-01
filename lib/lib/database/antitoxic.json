@@ -1,0 +1,62 @@
+{
+  "badwords": {
+    "list": [
+      "anjing",
+      "babi",
+      "bangsat",
+      "kontol",
+      "memek",
+      "jancok",
+      "asu",
+      "goblok",
+      "tolol",
+      "bodoh",
+      "ngentot",
+      "pantek",
+      "bego",
+      "idiot",
+      "kampret",
+      "cukimai",
+      "pukimak",
+      "kimak",
+      "keparat",
+      "bacot",
+      "njing",
+      "kntl",
+      "mmk",
+      "jembut",
+      "pepek",
+      "tempik",
+      "ngewe",
+      "ngentod",
+      "coli",
+      "masturbasi",
+      "ngocok",
+      "dajjal",
+      "lonte",
+      "pelacur",
+      "sundal",
+      "jalang",
+      "bajingan",
+      "brengsek"
+    ],
+    "custom": []
+  },
+  "groups": {},
+  "settings": {
+    "defaultAction": "delete",
+    "defaultWarnLimit": 3,
+    "exemptAdmins": true,
+    "exemptOwner": true,
+    "exemptLevel": 50,
+    "sensitivity": "medium",
+    "checkCaption": true,
+    "checkName": false
+  },
+  "warnings": {},
+  "stats": {
+    "totalDeleted": 0,
+    "totalWarnings": 0,
+    "totalKicks": 0
+  }
+}

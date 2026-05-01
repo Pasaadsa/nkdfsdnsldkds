@@ -1,0 +1,10 @@
+{
+  "couples": {},
+  "proposals": {},
+  "history": [],
+  "settings": {
+    "cooldown": 24,
+    "minLevel": 5,
+    "cost": 50000
+  }
+}

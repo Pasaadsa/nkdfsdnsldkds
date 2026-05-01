@@ -1,0 +1,22 @@
+{
+  "5585327044": {
+    "saldo": {
+      "ANDI": 189,
+      "BUDI": -71,
+      "CITRA": 94
+    },
+    "pernahLF": {
+      "BUDI": true
+    },
+    "backupSaldo": {
+      "ANDI": 239,
+      "BUDI": 129,
+      "CITRA": 0
+    },
+    "lastDepo": {
+      "nama": "ANDI",
+      "jumlah": 50,
+      "timestamp": 1765079751596
+    }
+  }
+}
